@@ -1,0 +1,233 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "user": {
+        "id": 101,
+        "username": "john_doe",
+        "profile_pic": "src/assets/users/1.jpg"
+      },
+      "image": "src/assets/posts/beach_sunset.jpg",
+      "caption": "Beautiful sunset 🌅 #Nature",
+      "likes": 120,
+      "comments": [
+        { "user": "alice_wonder", "comment": "Wow! Amazing shot! 📸", "likes": 5 },
+        { "user": "mark_92", "comment": "Where is this place?", "likes": 3 }
+      ],
+      "timestamp": "2025-02-11T14:30:00Z"
+    },
+    {
+      "id": 2,
+      "user": {
+        "id": 102,
+        "username": "foodie_jane",
+        "profile_pic": "src/assets/users/2.jpg"
+      },
+      "image": "src/assets/posts/pizza.jpg",
+      "caption": "Best pizza ever! 🍕 #foodie",
+      "likes": 340,
+      "comments": [
+        { "user": "chef_danny", "comment": "Yum, looks so good!", "likes": 7 }
+      ],
+      "timestamp": "2025-02-10T12:00:00Z"
+    },
+    {
+      "id": 3,
+      "user": {
+        "id": 103,
+        "username": "alley",
+        "profile_pic": "src/assets/users/3.jpg"
+      },
+      "image": "src/assets/posts/gym.jpg",
+      "caption": "Leg day complete 💪 #FitnessLife",
+      "likes": 215,
+      "comments": [
+        { "user": "strong_ana", "comment": "Keep it up!", "likes": 4 }
+      ],
+      "timestamp": "2025-02-09T08:45:00Z"
+    },
+    {
+      "id": 4,
+      "user": {
+        "id": 104,
+        "username": "art_queen",
+        "profile_pic": "src/assets/users/4.jpg"
+      },
+      "image": "src/assets/posts/painting.jpg",
+      "caption": "Art speaks where words are unable to explain 🎨",
+      "likes": 180,
+      "comments": [
+        { "user": "gallery_guy", "comment": "Masterpiece!", "likes": 6 }
+      ],
+      "timestamp": "2025-02-08T16:20:00Z"
+    },
+    {
+      "id": 5,
+      "user": {
+        "id": 105,
+        "username": "nature_soul",
+        "profile_pic": "src/assets/users/5.jpg"
+      },
+      "image": "src/assets/posts/forest.jpg",
+      "caption": "Green is not just a color, it's a feeling 🌲",
+      "likes": 421,
+      "comments": [
+        { "user": "hiker_luke", "comment": "Peaceful shot!", "likes": 10 }
+      ],
+      "timestamp": "2025-02-07T10:00:00Z"
+    },
+    {
+      "id": 6,
+      "user": {
+        "id": 106,
+        "username": "travel_girl",
+        "profile_pic": "src/assets/users/6.jpg"
+      },
+      "image": "src/assets/posts/mountains.jpg",
+      "caption": "On top of the world 🏔️ #Adventure",
+      "likes": 298,
+      "comments": [
+        { "user": "explore_boy", "comment": "Amazing view!", "likes": 8 }
+      ],
+      "timestamp": "2025-02-06T17:15:00Z"
+    },
+    {
+      "id": 7,
+      "user": {
+        "id": 107,
+        "username": "cat_mom",
+        "profile_pic": "src/assets/users/7.jpg"
+      },
+      "image": "src/assets/posts/cat.jpg",
+      "caption": "Meet Luna 🐱 #catlife",
+      "likes": 489,
+      "comments": [
+        { "user": "pet_lover", "comment": "So adorable!", "likes": 11 }
+      ],
+      "timestamp": "2025-02-05T09:30:00Z"
+    },
+    {
+      "id": 8,
+      "user": {
+        "id": 108,
+        "username": "book_buddy",
+        "profile_pic": "src/assets/users/8.jpg"
+      },
+      "image": "src/assets/posts/books.jpg",
+      "caption": "Lost in another world 📚 #bookworm",
+      "likes": 190,
+      "comments": [
+        { "user": "page_turner", "comment": "What are you reading?", "likes": 2 }
+      ],
+      "timestamp": "2025-02-04T20:50:00Z"
+    },
+    {
+      "id": 9,
+      "user": {
+        "id": 109,
+        "username": "car_freak",
+        "profile_pic": "src/assets/users/9.jpg"
+      },
+      "image": "src/assets/posts/car.jpg",
+      "caption": "Speed meets style 🏎️",
+      "likes": 503,
+      "comments": [
+        { "user": "engine_lover", "comment": "Ferrari or Lambo?", "likes": 9 }
+      ],
+      "timestamp": "2025-02-03T13:40:00Z"
+    },
+    {
+      "id": 10,
+      "user": {
+        "id": 110,
+        "username": "lissa",
+        "profile_pic": "src/assets/users/10.jpg"
+      },
+      "image": "src/assets/posts/code.jpg",
+      "caption": "Code. Debug. Repeat. 💻",
+      "likes": 305,
+      "comments": [
+        { "user": "dev_ninja", "comment": "Clean code FTW!", "likes": 6 }
+      ],
+      "timestamp": "2025-02-02T11:10:00Z"
+    }
+  ],
+  "profile":{
+         "id": 104,
+        "username": "art_queen",
+        "profile_pic": "src/assets/users/4.jpg"
+  },
+  "suggestions":[
+    {
+        "id": 102,
+        "username": "foodie_jane",
+        "profile_pic": "src/assets/users/2.jpg"
+    },
+    {
+         "id": 104,
+        "username": "art_queen",
+        "profile_pic": "src/assets/users/4.jpg"
+    },
+    {
+        "id": 110,
+        "username": "lissa",
+        "profile_pic": "src/assets/users/10.jpg"
+    },{
+        "id": 109,
+        "username": "car_freak",
+        "profile_pic": "src/assets/users/9.jpg"
+    }
+
+  ],
+  "story": [
+    {
+      "id": 1,
+      "user": {
+        "id": 101,
+        "username": "john_doe",
+        "profile_pic": "/assets/users/1.jpg"
+      },
+      "image": "/assets/posts/pizza.jpg"
+    },
+    {
+      "id": 2,
+      "user": {
+        "id": 102,
+        "username": "foodie_jane",
+        "profile_pic": "/assets/users/2.jpg"
+      },
+     "image": "/assets/posts/car.jpg"
+    },
+    {
+      "id": 3,
+      "user": {
+        "id": 103,
+        "username": "alley",
+        "profile_pic": "/assets/users/3.jpg"
+      },
+      "image": "/assets/posts/gym.jpg"
+    },
+    {
+      "id": 8,
+      "user": {
+        "id": 108,
+        "username": "book_buddy",
+        "profile_pic": "/assets/users/8.jpg"
+      },
+      "image": "/assets/posts/cat.jpg"
+    },
+    {
+      "id": 9,
+      "user": {
+        "id": 109,
+        "username": "car_freak",
+        "profile_pic": "/assets/users/9.jpg"
+      },
+      "image": "/assets/posts/forest.jpg"
+    }
+  ]
+}
+
+
+
+
